@@ -1,0 +1,31 @@
+{
+  "protocol_name": "phase1_gesture_recognition_v1",
+  "protocol_version": 1,
+  "description": "Supervised, operator-labelled, single-participant gesture recognition trial. The runner walks through a fixed schedule: for every repetition it visits each class in class_order and, for each class, runs a prepare window (excluded from metrics), a record window (ground-truth label = that class) and a rest window (excluded). IDLE trials are explicit no-gesture periods where the operator performs nothing.",
+  "class_order": [
+    "IDLE",
+    "MOVE",
+    "CLICK_LEFT",
+    "CLICK_RIGHT",
+    "SCROLL",
+    "FIST"
+  ],
+  "timing_seconds": {
+    "prepare": 3.0,
+    "record": 5.0,
+    "rest": 2.0
+  },
+  "key_bindings": {
+    "0": "IDLE",
+    "1": "MOVE",
+    "2": "CLICK_LEFT",
+    "3": "CLICK_RIGHT",
+    "4": "SCROLL",
+    "5": "FIST"
+  },
+  "randomize_order_default": false,
+  "notes": [
+    "timing_seconds and --repetitions are PROTOCOL PARAMETERS, not results. The actual values used for a run are recorded in that run's metadata.json. Any number reported in the paper must come from metadata.json of a real run.",
+    "Only frames with trial_phase == 'record' and a non-empty true_label are used by the analysis script."
+  ]
+}

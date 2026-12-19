@@ -1,0 +1,9 @@
+opencv-python
+mediapipe
+numpy
+pyautogui
+pygetwindow
+SpeechRecognition
+pyaudio
+qrcode
+Pillow
