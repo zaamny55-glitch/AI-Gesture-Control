@@ -65,7 +65,7 @@ AI-Gesture-Control/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/AI-Gesture-Control.git
+git clone https://github.com/zaamny55-glitch/AI-Gesture-Control.git
 cd AI-Gesture-Control
 ```
 
